@@ -1,0 +1,14 @@
+<Project>
+    <PropertyGroup>
+
+        <!-- The directory where Neon White is installed, whether that be the Steam or Xbox directory -->
+        <NWDirectory Condition="'$(NWDirectory)' == ''">
+            /home/chuli/.steam/steam/steamapps/common/Neon White/
+        </NWDirectory>
+        <!-- Whether or not to build for Xbox/Gamepass. Either false or true -->
+        <NWXbox Condition="'$(NWXbox)' == ''">
+            false
+        </NWXbox>
+
+    </PropertyGroup>
+</Project>
