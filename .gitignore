@@ -429,5 +429,5 @@ FodyWeavers.xsd
 *.msp
 
 # Neon White specific
-NeonWhiteConfig.props
-!NeonWhiteConfig.props.base
+NWConfig.props
+!NWConfig.props.base
