@@ -1,14 +1,6 @@
-﻿using MelonLoader.TinyJSON;
-using System;
-using System.Collections;
-using System.Collections.Generic;
-using System.IO;
-using System.Linq;
-using System.Runtime.InteropServices;
+﻿using System.Collections;
+using MelonLoader.TinyJSON;
 using UnityEngine;
-using static UILayoutGroup;
-using static UnityEngine.InputSystem.HID.HID;
-using Resource = InputDisplay.Resources.Resources;
 using Settings = InputDisplay.InputDisplay.Settings;
 
 

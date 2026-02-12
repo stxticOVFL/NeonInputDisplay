@@ -1,12 +1,9 @@
+using System.IO.Compression;
 using InputDisplay.Objects;
 using MelonLoader;
 using MelonLoader.Preferences;
 using MelonLoader.Utils;
-using NeonLite;
 using NeonLite.Modules;
-using System;
-using System.IO;
-using System.IO.Compression;
 using UnityEngine;
 
 namespace InputDisplay
@@ -43,7 +40,6 @@ namespace InputDisplay
             Settings.Register();
         }
 
-#pragma warning disable CS0414
         const bool priority = true;
         static bool active = true;
 
@@ -194,7 +190,7 @@ namespace InputDisplay
                         else
                             colorMode.Value = ColorMode.Pressed;
 
-                            var seperateScroll = CreateOrFind("Seperate Scrollwheel", false);
+                        var seperateScroll = CreateOrFind("Seperate Scrollwheel", false);
                         if (seperateScroll)
                             layout.Value = "Seperate Scroll";
 

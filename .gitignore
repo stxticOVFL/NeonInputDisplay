@@ -414,6 +414,7 @@ FodyWeavers.xsd
 !.vscode/extensions.json
 !.vscode/*.code-snippets
 .zed/*
+!.zed/tasks.json
 
 # Local History for Visual Studio Code
 .history/
