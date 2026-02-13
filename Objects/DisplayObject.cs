@@ -1,15 +1,6 @@
-﻿using MelonLoader.TinyJSON;
-using System;
-using System.Collections;
-using System.Collections.Generic;
-using System.Diagnostics.Eventing.Reader;
-using System.IO;
-using System.Linq;
-using System.Runtime.InteropServices;
+﻿using System.Collections;
+using MelonLoader.TinyJSON;
 using UnityEngine;
-using static UILayoutGroup;
-using static UnityEngine.InputSystem.HID.HID;
-using Resource = InputDisplay.Resources.Resources;
 using Settings = InputDisplay.InputDisplay.Settings;
 
 
@@ -187,7 +178,7 @@ namespace InputDisplay.Objects
             }
             else
             {
-                // just check textures 
+                // just check textures
                 foreach (var kv in textures)
                 {
                     if (File.Exists(kv.Value.Item1) && File.GetLastWriteTimeUtc(kv.Value.Item1) != kv.Value.Item2)
