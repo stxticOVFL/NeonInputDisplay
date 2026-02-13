@@ -11,7 +11,8 @@
         <NWCopy Condition="'$(NWCopy)' == ''">
             true
         </NWCopy>
-        <!-- Whether or not to build for Xbox/Gamepass. Either false or true -->
+        <!-- Whether or not to build for Xbox/Gamepass. Either false or true.
+             Defines XBOX and loads the BitCode DLLs. -->
         <NWXbox Condition="'$(NWXbox)' == ''">
             false
         </NWXbox>
